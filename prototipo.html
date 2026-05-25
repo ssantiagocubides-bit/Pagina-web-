@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEBRATECH - Software Textil</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top mx-auto mt-4 glass-nav rounded-pill px-4">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold fs-4 tracking-wide" href="#inicio">HEBRATECH</a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 fs-6">
+                    <li class="nav-item"><a class="nav-link text-white" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#soluciones">Soluciones</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#plataforma">Plataforma</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#control">Control</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Soporte</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Contacto</a></li>
+                </ul>
+                <a href="#" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">
+                    Iniciar Sesion
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-section position-relative d-flex align-items-center">
+        <div class="hero-overlay"></div> 
+
+        <div class="container position-relative z-1">
+            <div class="row align-items-center g-5">
+                
+                <div class="col-lg-5">
+                    <p class="text-primary fw-bold mb-3" style="letter-spacing: 1px; font-size: 0.85rem;">
+                        SOFTWARE INTELIGENTE PARA LA INDUSTRIA TEXTIL
+                    </p>
+                    
+                    <h1 class="display-4 fw-bold mb-4 text-white lh-sm">
+                        Optimiza la producción.<br>
+                        Mejora la productividad.<br>
+                        <span class="text-primary">Transforma</span> tu industria textil.
+                    </h1>
+                    
+                    <p class="text-white-50 fs-5 mb-5 pe-lg-4 lh-base"></p>
+                    
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold d-flex align-items-center gap-2">
+                            Solicitar demo <i class="bi bi-chevron-right small"></i>
+                        </a>
+                        <a href="#plataforma" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold d-flex align-items-center gap-2 border-secondary text-white">
+                            Conocer plataforma <i class="bi bi-chevron-right small"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="dashboard-ui p-3 shadow-lg">
+                        <div class="row g-0 h-100">
+                            <div class="col-2 dash-sidebar p-2 d-flex flex-column gap-2 rounded-start-3">
+                                <h6 class="text-white fw-bold mb-3 px-2">HEBRATECH</h6>
+                                <div class="dash-nav-item active rounded px-2 py-1"><i class="bi bi-house-door me-2"></i>Inicio</div>
+                                <div class="dash-nav-item text-white-50 px-2 py-1"><i class="bi bi-box-seam me-2"></i>Producción</div>
+                                <div class="dash-nav-item text-white-50 px-2 py-1"><i class="bi bi-people me-2"></i>Operarios</div>
+                                
+                                <div class="dash-nav-item text-white-50 px-2 py-1"><i class="bi bi-card-list me-2"></i>Órdenes</div>
+                                <div class="dash-nav-item text-white-50 px-2 py-1 mt-auto"><i class="bi bi-gear me-2"></i>Configuración</div>
+                            </div>
+                            
+                            <div class="col-10 p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h6 class="mb-0 fw-bold">Resumen General</h6>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <i class="bi bi-bell text-white-50"></i>
+                                        <div class="bg-secondary rounded-circle" style="width:24px; height:24px;"></div>
+                                        <div style="font-size: 0.6rem; line-height:1.1;">
+                                            <span class="d-block text-white">Administrador</span>
+                                            <span class="text-white-50">Planta 1</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row g-2 mb-3">
+                                    <div class="col-3"><div class="dash-card p-2">
+                                        <span class="text-white-50 d-block mb-1">Producción hoy</span>
+                                        <h5 class="mb-0 fw-bold text-white">8,760</h5>
+                                        <span class="text-success" style="font-size: 0.6rem;">+ 12.5%</span>
+                                    </div></div>
+                                    <div class="col-3"><div class="dash-card p-2">
+                                        <span class="text-white-50 d-block mb-1">Eficiencia</span>
+                                        <h5 class="mb-0 fw-bold text-white">92.4%</h5>
+                                        <span class="text-success" style="font-size: 0.6rem;">+ 3.1%</span>
+                                    </div></div>
+                                    <div class="col-3"><div class="dash-card p-2">
+                                        <span class="text-white-50 d-block mb-1">Órdenes activas</span>
+                                        <h5 class="mb-0 fw-bold text-white">24</h5>
+                                        <span class="text-success" style="font-size: 0.6rem;">+ 5</span>
+                                    </div></div>
+                                    <div class="col-3"><div class="dash-card p-2">
+                                        <span class="text-white-50 d-block mb-1">Operarios activos</span>
+                                        <h5 class="mb-0 fw-bold text-white">128</h5>
+                                        <span class="text-success" style="font-size: 0.6rem;">+ 15</span>
+                                    </div></div>
+                                </div>
+
+                                <div class="row g-2 mb-3">
+                                    <div class="col-8">
+                                        <div class="dash-card p-2 h-100 position-relative">
+                                            <span class="text-white-50 d-block mb-3">Producción por hora</span>
+                                            <div class="w-100 mt-4 border-top border-primary border-2 opacity-50 position-relative">
+                                                <div class="position-absolute bg-primary rounded-circle" style="width:8px; height:8px; top:-5px; right:30%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="dash-card p-2 h-100 d-flex align-items-center gap-2">
+                                            <i class="bi bi-pie-chart-fill text-primary" style="font-size: 3rem;"></i>
+                                            <ul class="list-unstyled text-white-50 mb-0" style="font-size: 0.6rem;">
+                                                <li><i class="bi bi-circle-fill text-primary me-1"></i> Línea 1 (35%)</li>
+                                                <li><i class="bi bi-circle-fill text-info me-1"></i> Línea 2 (30%)</li>
+                                                <li><i class="bi bi-circle-fill text-success me-1"></i> Línea 3 (20%)</li>
+                                                <li><i class="bi bi-circle-fill text-warning me-1"></i> Línea 4 (15%)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="dash-card p-2">
+                                    <span class="text-white-50 d-block mb-2">Órdenes en proceso</span>
+                                    <table class="table table-dark table-sm table-borderless text-white-50 mb-0" style="font-size: 0.65rem;">
+                                        <thead>
+                                            <tr>
+                                                <th>Orden</th>
+                                                <th>Producto</th>
+                                                <th>Progreso</th>
+                                                <th>Estado</th>
+                                                <th>Entrega</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>ORD-001</td><td>Playera básica</td><td><div class="progress mt-1" style="height:4px;"><div class="progress-bar bg-primary" style="width: 75%"></div></div></td><td class="text-success">En proceso</td><td>24/06/2024</td></tr>
+                                            <tr><td>ORD-002</td><td>Sudadera</td><td><div class="progress mt-1" style="height:4px;"><div class="progress-bar bg-primary" style="width: 60%"></div></div></td><td class="text-success">En proceso</td><td>25/06/2024</td></tr>
+                                            <tr><td>ORD-003</td><td>Pantalón deportivo</td><td><div class="progress mt-1" style="height:4px;"><div class="progress-bar bg-primary" style="width: 30%"></div></div></td><td class="text-success">En proceso</td><td>26/06/2024</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="soluciones" class="py-5 pb-5" style="background-color: #0d1117;">
+        <div class="container py-5 mt-4">
+            
+            <div class="text-center mb-5">
+                <p class="text-primary fw-bold text-uppercase mb-2" style="font-size: 0.8rem; letter-spacing: 1px;">Problemas que resolvemos</p>
+                <h2 class="fw-bold text-white fs-2 mb-5">Elimina los obstáculos que frenan tu producción</h2>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4">
+                <div class="col">
+                    <div class="problem-card hover-card p-4 h-100">
+                        <div class="icon-box mb-3">
+                            <i class="bi bi-clock-history text-primary fs-5"></i>
+                        </div>
+                        <h6 class="text-white fw-bold mb-3">Tiempos muertos</h6>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Reduce paros y esperas innecesarias en la línea de producción.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="problem-card hover-card p-4 h-100">
+                        <div class="icon-box mb-3">
+                            <i class="bi bi-person-down text-primary fs-5"></i>
+                        </div>
+                        <h6 class="text-white fw-bold mb-3">Baja productividad</h6>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Mejora el rendimiento de tus operarios con procesos eficientes.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="problem-card hover-card p-4 h-100">
+                        <div class="icon-box mb-3">
+                            <i class="bi bi-layers text-primary fs-5"></i>
+                        </div>
+                        <h6 class="text-white fw-bold mb-3">Procesos manuales</h6>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Automatiza tareas repetitivas y reduce errores humanos.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="problem-card hover-card p-4 h-100">
+                        <div class="icon-box mb-3">
+                            <i class="bi bi-bar-chart-line text-primary fs-5"></i>
+                        </div>
+                        <h6 class="text-white fw-bold mb-3">Falta de monitoreo</h6>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Obtén visibilidad en tiempo real de toda tu operación.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="problem-card hover-card p-4 h-100">
+                        <div class="icon-box mb-3">
+                            <i class="bi bi-truck text-primary fs-5"></i>
+                        </div>
+                        <h6 class="text-white fw-bold mb-3">Retrasos operativos</h6>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Cumple con tiempos de entrega y mejora la satisfacción de tus clientes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="plataforma" class="py-5" style="background-color: #050816;">
+        <div class="container py-5">
+            
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-white display-6">Nuestra Plataforma</h2>
+                <p class="text-white-50 mt-3" style="font-size: 0.95rem;">Diseñada para aumentar la productividad industrial.</p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="p-4 h-100 rounded-4 hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-diagram-3 text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Conecta</h5>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Integra operarios, máquinas y procesos.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-4 h-100 rounded-4 hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-cpu text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Automatiza</h5>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Reduce tareas repetitivas y mejora tiempos.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-4 h-100 rounded-4 hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-bar-chart text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Monitorea</h5>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Visualiza métricas y producción en vivo.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-4 h-100 rounded-4 hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-clipboard-data text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Analiza</h5>
+                        <p class="text-white-50 mb-0" style="font-size: 0.85rem;">Obtén reportes inteligentes de rendimiento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="control" class="py-5 bg-black">
+        <div class="container py-5">
+            
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-white display-6">Control Total</h2>
+                <p class="text-white-50 mt-3" style="font-size: 0.95rem;">Herramientas avanzadas para la gestión completa de tu operación.</p>
+            </div>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <div class="p-4 h-100 rounded-4 d-flex flex-column hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-clipboard-check text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Asignación de Tareas</h5>
+                        <p class="text-white-50 mb-4 small">Organiza y delega las órdenes de trabajo a tu equipo de forma instantánea. Supervisa el progreso de las actividades minuto a minuto y optimiza los tiempos de entrega.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto">
+                            <span class="badge border border-secondary text-white-50 rounded-pill fw-normal px-3 py-2">Notificaciones</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-8 col-lg-6">
+                    <div class="p-4 h-100 rounded-4 d-flex flex-column hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-box-seam text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Control de producción</h5>
+                        <p class="text-white-50 mb-4 small">Supervisa y regula todo el ciclo de fabricación de principio a fin, optimiza el uso de recursos y reduce los tiempos de inactividad en la industria.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto">
+                            <span class="badge border border-secondary text-white-50 rounded-pill fw-normal px-3 py-2">Stock mínimo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-8 col-lg-6">
+                    <div class="p-4 h-100 rounded-4 d-flex flex-column hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-list-check text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Reportes de Producción</h5>
+                        <p class="text-white-50 mb-4 small">Analiza el rendimiento general mediante indicadores clave (KPIs). Identifica fallos operativos, evalúa la productividad de cada jornada y detecta puntos de mejora fácilmente.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto">
+                            <span class="badge border border-secondary text-white-50 rounded-pill fw-normal px-3 py-2">Gráficas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-8 col-lg-6">
+                    <div class="p-4 h-100 rounded-4 d-flex flex-column hover-card" style="background-color: #0c1225; border: 1px solid rgba(255, 255, 255, 0.05);">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 55px; height: 55px; background-color: rgba(13, 110, 253, 0.15);">
+                            <i class="bi bi-person-badge text-primary fs-4"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-3">Rendimiento de Operarios</h5>
+                        <p class="text-white-50 mb-4 small">Evalúa la productividad semanal de tu equipo y analiza las fluctuaciones en su rendimiento. Identifica fácilmente caídas en la eficiencia para aplicar soluciones a tiempo y mantener los objetivos de la planta.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-auto">
+                            <span class="badge border border-secondary text-white-50 rounded-pill fw-normal px-3 py-2">Operario</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer pt-5 pb-4" style="background-color: #0d1117; border-top: 1px solid rgba(255, 255, 255, 0.05);">
+        <div class="container mt-3">
+            <div class="row gy-5 mb-5">
+                
+                <div class="col-lg-5 col-md-12 pe-lg-5">
+                    <a href="#inicio" class="text-decoration-none d-flex align-items-center mb-3">
+                        <span class="fw-bold fs-4 tracking-wide text-white">HEBRATECH</span>
+                    </a>
+                    <p class="text-white-50 mb-4" style="font-size: 0.9rem; line-height: 1.6;">
+                        Sistema MES para satélites textiles. Producción inteligente, control total y equipos coordinados.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h6 class="text-white fw-bold mb-4" style="letter-spacing: 1px; font-size: 0.85rem;">SISTEMA</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-3 footer-links" style="font-size: 0.9rem;">
+                        <li><a href="#">Producción</a></li>
+                        <li><a href="#">Inventario</a></li>
+                        <li><a href="#">Reportes</a></li>
+                        <li><a href="#">Incidencias</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h6 class="text-white fw-bold mb-4" style="letter-spacing: 1px; font-size: 0.85rem;">EMPRESA</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-3 footer-links" style="font-size: 0.9rem;">
+                        <li><a href="#">Quiénes somos</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6">
+                    <h6 class="text-white fw-bold mb-4" style="letter-spacing: 1px; font-size: 0.85rem;">LEGAL</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-3 footer-links" style="font-size: 0.9rem;">
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Seguridad</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-4 mt-2" style="border-top: 1px solid rgba(255, 255, 255, 0.05);">
+                <p class="text-white-50 mb-3 mb-md-0" style="font-size: 0.8rem;">
+                    &copy; 2026 HebraTech Inc. — Bogotá, Colombia
+                </p>
+                <div class="d-flex align-items-center gap-2 text-white-50" style="font-size: 0.8rem; cursor: pointer;">
+                    <i class="bi bi-globe"></i> Español
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

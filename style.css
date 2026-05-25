@@ -1,0 +1,127 @@
+/* GLOBAL */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* NAVBAR TIPO CRISTAL (Glassmorphism) */
+.glass-nav {
+    max-width: 90%; 
+    background: rgba(13, 17, 23, 0.7); 
+    backdrop-filter: blur(12px); 
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08); 
+}
+
+/* HERO SECTION CON IMAGEN DE FONDO */
+.hero-section {
+    min-height: 100vh;
+    padding-top: 100px; 
+    background: url('https://images.unsplash.com/photo-1565514020179-026b92b84bb6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center center / cover no-repeat;
+}
+
+/* DEGRADADO OSCURO SOBRE LA IMAGEN */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(9, 11, 16, 0.98) 25%, rgba(9, 11, 16, 0.7) 100%);
+    z-index: 0;
+}
+
+/* DISEÑO DEL DASHBOARD (Falso) */
+.dashboard-ui {
+    background-color: #161b22; 
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    font-size: 0.75rem; 
+}
+
+.dash-sidebar {
+    background-color: #0d1117;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dash-nav-item.active {
+    background-color: #0d6efd;
+    color: rgb(255, 255, 255);
+}
+
+.dash-card {
+    background-color: #0d1117;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+}
+
+/* TARJETAS DE "PROBLEMAS QUE RESOLVEMOS" */
+.problem-card {
+    background: #161b22; 
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+}
+
+.icon-box {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(13, 110, 253, 0.15); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CLASE REUTILIZABLE PARA ANIMACIÓN */
+.hover-card {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(13, 110, 253, 0.5) !important; 
+}
+
+
+/* =========================================
+   FOOTER ESTILOS
+   ========================================= */
+
+/* Estilos de los enlaces de texto */
+.footer-links a {
+    color: rgba(255, 255, 255, 0.55);
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #0d6efd; /* Azul de bootstrap */
+    transform: translateX(4px); /* Pequeño desplazamiento a la derecha */
+}
+
+/* Botones de Redes Sociales */
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px; /* Cuadraditos redondeados igual que en tu imagen */
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background-color: transparent;
+    font-size: 1.1rem;
+}
+
+.social-icon:hover {
+    background-color: rgba(13, 110, 253, 0.15);
+    border-color: rgba(13, 110, 253, 0.5);
+    color: #0d6efd;
+    transform: translateY(-3px);
+}
